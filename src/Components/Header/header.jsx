@@ -60,6 +60,7 @@ function Navbar() {
   const pathname = usePathname();
   const [megaOpen, setMegaOpen] = useState(false);
   const [activeCat, setActiveCat] = useState(SERVICE_CATEGORIES[0].id);
+  const [mobileOpenCats, setMobileOpenCats] = useState({ customers: true });
 
   const megaWrapRef = useRef(null);
   const closeTimerRef = useRef(null);
@@ -67,7 +68,11 @@ function Navbar() {
   const currentCategory =
     SERVICE_CATEGORIES.find((c) => c.id === activeCat) || SERVICE_CATEGORIES[0];
 
+  const isDesktop = () =>
+    typeof window !== "undefined" && window.matchMedia("(min-width: 992px)").matches;
+
   const openMega = () => {
+    if (!isDesktop()) return;
     if (closeTimerRef.current) {
       clearTimeout(closeTimerRef.current);
       closeTimerRef.current = null;
@@ -76,10 +81,27 @@ function Navbar() {
   };
 
   const scheduleCloseMega = () => {
+    if (!isDesktop()) return;
     if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
     closeTimerRef.current = setTimeout(() => {
       setMegaOpen(false);
     }, 180);
+  };
+
+  const closeMobileDrawer = () => {
+    setMegaOpen(false);
+    if (typeof document !== "undefined") {
+      const collapseEl = document.getElementById("navbarNav");
+      if (collapseEl && collapseEl.classList.contains("show")) {
+        collapseEl.classList.remove("show");
+        const toggler = document.querySelector(".navbar-toggler[data-bs-target='#navbarNav']");
+        if (toggler) toggler.setAttribute("aria-expanded", "false");
+      }
+    }
+  };
+
+  const toggleMobileCat = (id) => {
+    setMobileOpenCats((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
   useEffect(() => {
@@ -102,7 +124,7 @@ function Navbar() {
   }, []);
 
   useEffect(() => {
-    setMegaOpen(false);
+    closeMobileDrawer();
   }, [pathname]);
 
   const isActive = (path, end = false) => {
@@ -118,7 +140,7 @@ function Navbar() {
       <nav className="navbar navbar-expand-lg">
         <div className="navbar-container" style={{ position: "relative" }}>
           <div className="logo-container">
-            <Link className="navbar-brand" href="/">
+            <Link className="navbar-brand" href="/" onClick={closeMobileDrawer}>
               <img
                 src="/assets/images/darkmetrix_logo1.png"
                 className="site-logo img-fluid"
@@ -143,18 +165,18 @@ function Navbar() {
           <div className="collapse navbar-collapse" id="navbarNav">
             <ul className="navbar-nav mx-auto">
               <li className="nav-item">
-                <Link href="/" className={navClass("/", "nav-link", true)}>
+                <Link href="/" className={navClass("/", "nav-link", true)} onClick={closeMobileDrawer}>
                   Home
                 </Link>
               </li>
 
               <li className="nav-item">
-                <Link href="/about" className={navClass("/about")}>
+                <Link href="/about" className={navClass("/about")} onClick={closeMobileDrawer}>
                   About
                 </Link>
               </li>
 
-              {/* Services Mega Dropdown */}
+              {/* Services Mega Dropdown (Desktop) + Accordion (Mobile) */}
               <li
                 ref={megaWrapRef}
                 className="nav-item position-static"
@@ -163,24 +185,21 @@ function Navbar() {
               >
                 <button
                   type="button"
-                  onClick={() => {
-                    openMega();
-                    setMegaOpen((prev) => !prev);
-                  }}
-                  className={`nav-link dropdown-toggle bg-transparent border-0 ${
+                  onClick={() => setMegaOpen((prev) => !prev)}
+                  className={`nav-link dropdown-toggle bg-transparent border-0 w-100 text-start ${
                     isDropdownActive(ALL_SERVICE_PATHS) || megaOpen ? "active" : ""
                   }`}
                 >
                   Services <i className="fa-solid fa-angle-down accent-color"></i>
                 </button>
 
+                {/* Desktop Mega Menu */}
                 {megaOpen && (
                   <div
-                    className="dm-mega-menu"
+                    className="dm-mega-menu d-none d-lg-grid"
                     onMouseEnter={openMega}
                     onMouseLeave={scheduleCloseMega}
                   >
-                    {/* Left Panel: 3 Categories */}
                     <div className="dm-mega-sidebar">
                       {SERVICE_CATEGORIES.map((cat) => (
                         <button
@@ -199,12 +218,11 @@ function Navbar() {
                       ))}
                     </div>
 
-                    {/* Right Panel: Clickable Service Pages */}
                     <div className="dm-mega-content">
                       <Link
                         href={currentCategory.href}
                         className="dm-mega-heading"
-                        onClick={() => setMegaOpen(false)}
+                        onClick={closeMobileDrawer}
                       >
                         {currentCategory.title} &rarr;
                       </Link>
@@ -214,7 +232,7 @@ function Navbar() {
                             key={item.href}
                             href={item.href}
                             className="dm-mega-link"
-                            onClick={() => setMegaOpen(false)}
+                            onClick={closeMobileDrawer}
                           >
                             {item.label}
                           </Link>
@@ -223,16 +241,67 @@ function Navbar() {
                     </div>
                   </div>
                 )}
+
+                {/* Mobile 3-Section Accordion */}
+                {megaOpen && (
+                  <div className="dm-mobile-services d-lg-none">
+                    {SERVICE_CATEGORIES.map((cat) => {
+                      const isOpen = !!mobileOpenCats[cat.id];
+                      return (
+                        <div key={cat.id} className="dm-mobile-cat">
+                          <button
+                            type="button"
+                            className="dm-mobile-cat-btn"
+                            onClick={() => toggleMobileCat(cat.id)}
+                            aria-expanded={isOpen}
+                          >
+                            <div>
+                              <div className="dm-mega-tab-title">{cat.title}</div>
+                              <div className="dm-mega-tab-count">{cat.count}</div>
+                            </div>
+                            <i
+                              className={`fa-solid ${
+                                isOpen ? "fa-chevron-up" : "fa-chevron-down"
+                              }`}
+                            ></i>
+                          </button>
+
+                          {isOpen && (
+                            <div className="dm-mobile-links">
+                              <Link
+                                href={cat.href}
+                                className="dm-mobile-overview-link"
+                                onClick={closeMobileDrawer}
+                              >
+                                Overview &rarr;
+                              </Link>
+                              {cat.items.map((item) => (
+                                <Link
+                                  key={item.href}
+                                  href={item.href}
+                                  className="dm-mobile-link"
+                                  onClick={closeMobileDrawer}
+                                >
+                                  {item.label}
+                                </Link>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
               </li>
 
               <li className="nav-item">
-                <Link href="/blog" className={navClass("/blog")}>
+                <Link href="/blog" className={navClass("/blog")} onClick={closeMobileDrawer}>
                   Blog
                 </Link>
               </li>
 
               <li className="nav-item">
-                <Link href="/contact" className={navClass("/contact")}>
+                <Link href="/contact" className={navClass("/contact")} onClick={closeMobileDrawer}>
                   Contact Us
                 </Link>
               </li>
