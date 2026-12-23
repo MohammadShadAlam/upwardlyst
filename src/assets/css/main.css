@@ -802,9 +802,9 @@ body.lightmode .form select{
 }
 
 .sidebar-dropdown-menu.active {
-    max-height: 100%;
-    padding-top: 10px;
-    padding-bottom: 10px;
+  max-height: 70vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .below-dropdown {
     transition: margin-top 0.1s ease-in-out;
@@ -818,6 +818,59 @@ body.lightmode .form select{
 .sidebar::-webkit-scrollbar-thumb {
     background: gray;
     border-radius: 5px;
+}
+
+.dm-sidebar-services {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+  padding-left: 4px;
+}
+
+.dm-sidebar-cat {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+}
+
+.dm-sidebar-cat-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: transparent;
+  border: 0;
+  color: #f4f4f5;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.dm-sidebar-sublist {
+  list-style: none;
+  margin: 0;
+  padding: 0 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dm-sidebar-overview {
+  color: #c82bff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dm-sidebar-link {
+  color: #d4d4d8;
+  font-size: 13px;
+  text-decoration: none;
+  display: block;
+  padding: 4px 0;
 }
 
 /* ================== 10. Content Edit Sidebar ================== */
