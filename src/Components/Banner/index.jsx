@@ -134,9 +134,9 @@ function BannerHomeSection() {
                                             </a>
                                             <div className="banner-reviewer">
                                                 <div className="d-flex flex-row align-items-center">
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Reviewer" className="avatar" />
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Reviewer" className="avatar" />
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 66.jpeg" alt="Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 44.jpeg" alt="Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 37.png" alt="Reviewer" className="avatar" />
                                                 </div>
                                                 <div className="detail">
                                                     <span>1k+ Positive</span>

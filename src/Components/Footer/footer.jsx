@@ -11,7 +11,7 @@ const Footer = () => {
                             <div className="col col-lg-4">
                                 <div className="footer-logo-container">
                                     <div className="logo-container-footer">
-                                    <img src="/assets/images/darkmetrix_logo1.png" alt="Logo" className="site-logo img-fluid" />
+                                    <img src="/assets/images/dark metrix logo white.png" alt="Logo" className="site-logo img-fluid" />
                                     </div>
                                     <h4>Turning Digital Intent Into Growth</h4>
                                     <p>

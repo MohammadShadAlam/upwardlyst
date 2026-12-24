@@ -23,7 +23,7 @@ export default function ThemeSwitcher() {
                 localStorage.setItem('lightmode', 'active');
     
                 siteLogos.forEach((logo) => {
-                    logo.setAttribute('src', 'assets/images/darkmetrix_logo1.png');
+                    logo.setAttribute('src', 'assets/images/dark metrix logo.png');
                 });
     
                 partnerLogos.forEach((img) => {
@@ -37,7 +37,7 @@ export default function ThemeSwitcher() {
                 localStorage.removeItem('lightmode');
     
                 siteLogos.forEach((logo) => {
-                    logo.setAttribute('src', 'assets/images/darkmetrix_logo1.png');
+                    logo.setAttribute('src', 'assets/images/dark metrix logo white.png');
                 });
     
                 partnerLogos.forEach((img) => {

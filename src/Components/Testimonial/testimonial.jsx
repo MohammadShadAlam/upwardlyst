@@ -19,9 +19,9 @@ const TestimonialSection = () => {
                                         <div className="d-flex flex-column flex-md-row flex-lg-column justify-content-between gspace-3">
                                             <div className="testimonial-reviewer">
                                                 <div className="avatar-container">
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Testimonial Reviewer" className="avatar" />
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Testimonial Reviewer" className="avatar" />
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Testimonial Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 66.jpeg" alt="Testimonial Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 44.jpeg" alt="Testimonial Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 37.png" alt="Testimonial Reviewer" className="avatar" />
                                                     <img src="/assets/images/dummy-img-400x400.jpg" alt="Testimonial Reviewer" className="avatar" />
                                                 </div>
                                                 <div className="detail">

@@ -1,9 +1,9 @@
 export const teamData = [
 	{
 		id: 1,
-		name: "Mohammad Simab",
-		title: "Founder, Dark Metrix",
-		image: "/assets/images/dummy-img-600x800.jpg",
+		name: "Khurshid Ahmad",
+		title: "Founder & CEO, Advantage Services",
+		image: "/assets/images/Khurshid Ahmad .png",
 		socials: {
 		facebook: "https://facebook.com",
 		instagram: "https://instagram.com",
@@ -12,8 +12,8 @@ export const teamData = [
 	},
 	{
 		id: 2,
-		name: "Mohammad Danish",
-		title: "Co-Founder, Dark Metrix",
+		name: "Mohammad Simab",
+		title: "Founder, Dark Metrix",
 		image: "/assets/images/dummy-img-600x800.jpg",
 		socials: {
 		facebook: "https://facebook.com",

@@ -129,7 +129,7 @@ function Sidebar() {
         <div className="sidebar-header">
           <div className="logo">
             <img
-              src="/assets/images/darkmetrix_logo1.png"
+              src="/assets/images/dark metrix logo white.png"
               className="site-logo img-fluid logo"
               alt="Logo"
             />

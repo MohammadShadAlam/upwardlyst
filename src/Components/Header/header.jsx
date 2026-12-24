@@ -142,7 +142,7 @@ function Navbar() {
           <div className="logo-container">
             <Link className="navbar-brand" href="/" onClick={closeMobileDrawer}>
               <img
-                src="/assets/images/darkmetrix_logo1.png"
+                src="/assets/images/dark metrix logo white.png"
                 className="site-logo img-fluid"
                 alt="Logo"
                 style={{ width: "115px", maxWidth: "100%", height: "auto" }}

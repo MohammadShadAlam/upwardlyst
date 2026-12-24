@@ -13,7 +13,7 @@ const TeamSection = () => {
                             <div className="d-flex flex-column align-items-center gspace-2">
                                 <div className="sub-heading">
                                     <i className="fa-regular fa-circle-dot"></i>
-                                    <span>Our Team</span>
+                                    <span>Our Strategic Edge</span>
                                 </div>
                                 <h2 className="title-heading">
                                     Meet the Minds Behind Dark Metrix
