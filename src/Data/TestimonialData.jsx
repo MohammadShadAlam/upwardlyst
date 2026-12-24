@@ -26,10 +26,10 @@ export const testimonials = [
     {
         id: 4,
         name: "James Peterson",
-        title: "COO, BrightWave",
+        title: "Founder & CEO, Techforing",
         content: "Highly professional and results-oriented. Marko's expertise in branding and content marketing helped us build a strong online identity.",
         rating: 5,
-        image: "/assets/images/dummy-img-400x400.jpg",
+        image: "/assets/images/image 99.png",
     },
     {
         id: 5,

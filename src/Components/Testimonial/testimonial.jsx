@@ -22,7 +22,7 @@ const TestimonialSection = () => {
                                                     <img src="/assets/images/image 66.jpeg" alt="Testimonial Reviewer" className="avatar" />
                                                     <img src="/assets/images/image 44.jpeg" alt="Testimonial Reviewer" className="avatar" />
                                                     <img src="/assets/images/image 37.png" alt="Testimonial Reviewer" className="avatar" />
-                                                    <img src="/assets/images/dummy-img-400x400.jpg" alt="Testimonial Reviewer" className="avatar" />
+                                                    <img src="/assets/images/image 99.png" alt="Testimonial Reviewer" className="avatar" />
                                                 </div>
                                                 <div className="detail">
                                                     <h6>1k+ Positive</h6>

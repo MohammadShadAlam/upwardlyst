@@ -58,8 +58,8 @@ const Footer = () => {
                                 <div className="footer-contact-container">
                                     <h5>Contact Info</h5>
                                     <ul className="contact-list">
-                                        <li>darkmetrix@gmail.com</li>
-                                        <li>+91 9920726697</li>
+                                        <li>hello.darkmetrix@gmail.com  </li>
+                                        <li>+91 8862936285</li>
                                         <li>JTC, Frazer Road, Patna</li>
                                     </ul>
                                     <div className="d-flex flex-column gspace-1">

@@ -14,7 +14,7 @@ export const teamData = [
 		id: 2,
 		name: "Mohammad Simab",
 		title: "Founder, Dark Metrix",
-		image: "/assets/images/dummy-img-600x800.jpg",
+		image: "/assets/images/image 38.png",
 		socials: {
 		facebook: "https://facebook.com",
 		instagram: "https://instagram.com",

@@ -317,7 +317,7 @@ function Navbar() {
               <div className="icon-circle">
                 <i className="fa-solid fa-phone-volume"></i>
               </div>
-              <h6>+91 9920726697</h6>
+              <h6>+91 8862936285</h6>
             </div>
           </div>
         </div>
