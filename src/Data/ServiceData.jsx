@@ -6,10 +6,8 @@ export const services = [
         content: "Turn advertising spend into measurable growth with data-driven campaigns focused on customer acquisition, conversions, sales and ROI.",
         speed: "slow",
         link: "/performance-marketing",
-
-  },
-
-   {
+    },
+    {
         id: 2,
         icon: "/assets/images/Icon-5.png",
         title: "Search Engine Optimization",
@@ -17,8 +15,7 @@ export const services = [
         speed: "normal",
         link: "/seo",
     },
-
-{
+    {
         id: 3,
         icon: "/assets/images/Icon-6.png",
         title: "PPC Advertising",
@@ -26,8 +23,7 @@ export const services = [
         speed: "fast",
         link: "/ppc-advertising",
     },
-
-     {
+    {
         id: 4,
         icon: "/assets/images/Icon-7.png",
         title: "Social Media Marketing",
@@ -35,7 +31,6 @@ export const services = [
         speed: "slow",
         link: "/single_services",
     },
-
     {
         id: 5,
         icon: "/assets/images/Icon-8.png",
@@ -44,8 +39,7 @@ export const services = [
         speed: "slow",
         link: "/content-marketing",
     },
-
- {
+    {
         id: 6,
         icon: "/assets/images/Icon-4.png",
         title: "Web & App Development",
@@ -53,15 +47,92 @@ export const services = [
         speed: "slow",
         link: "/web-app-development",
     },
-
-{
+    {
         id: 7,
-        icon: "/assets/images/digital-marketing-icons-N952ZWA.png", 
+        icon: "/assets/images/digital-marketing-icons-N952ZWA.png",
         title: "Artificial Intelligence",
         content: "Automate processes, gain actionable data insights, and drive innovation with custom AI models and intelligent software solutions.",
         speed: "slow",
         link: "/artificial-intelligence",
     },
-  
-   
+    {
+        id: 8,
+        icon: "/assets/images/icon-1.png",
+        title: "Lead Generation",
+        content: "Attract, capture, and qualify high-intent prospects with targeted acquisition funnels built to fill your sales pipeline consistently.",
+        speed: "slow",
+        link: "/lead-generation",
+    },
+    {
+        id: 9,
+        icon: "/assets/images/Icon-2.png",
+        title: "AEO & GEO",
+        content: "Optimize your brand visibility across AI-powered answer engines and generative search platforms to capture emerging buyer intent.",
+        speed: "normal",
+        link: "/aeo-geo",
+    },
+    {
+        id: 10,
+        icon: "/assets/images/Icon-3.png",
+        title: "Email Marketing",
+        content: "Convert leads and drive repeat revenue with personalized email campaigns, automated nurture flows, and lifecycle retention strategies.",
+        speed: "fast",
+        link: "/email-marketing",
+    },
+    {
+        id: 11,
+        icon: "/assets/images/Icon-10.png",
+        title: "Conversion Rate Optimization",
+        content: "Eliminate funnel friction and run data-backed experiments to turn more of your existing website visitors into paying customers.",
+        speed: "slow",
+        link: "/cro",
+    },
+    {
+        id: 12,
+        icon: "/assets/images/Icon-11.png",
+        title: "E-commerce Development",
+        content: "Launch custom, mobile-first online stores with seamless checkout flows, payment integrations, and built-in conversion optimization.",
+        speed: "normal",
+        link: "/ecommerce-development",
+    },
+    {
+        id: 13,
+        icon: "/assets/images/Icon-12.png",
+        title: "Web Application Development",
+        content: "Turn complex business workflows into fast, intuitive web apps, dashboards, and SaaS portals tailored to your exact operational needs.",
+        speed: "fast",
+        link: "/web-application-development",
+    },
+    {
+        id: 14,
+        icon: "/assets/images/Icon-4.png",
+        title: "Mobile App Development",
+        content: "Design and build responsive mobile applications for Android and iOS that deliver smooth performance and meaningful user engagement.",
+        speed: "slow",
+        link: "/mobile-app-development",
+    },
+    {
+        id: 15,
+        icon: "/assets/images/Icon-5.png",
+        title: "Landing Page Development",
+        content: "Launch fast, message-matched campaign pages engineered to turn paid clicks into qualified leads, demos, and sales.",
+        speed: "normal",
+        link: "/landing-page-development",
+    },
+    {
+        id: 16,
+        icon: "/assets/images/Icon-6.png",
+        title: "AI Agent Development",
+        content: "Build custom, tool-connected AI agents that answer customer questions, qualify leads, and execute multi-step workflows 24/7.",
+        speed: "fast",
+        link: "/ai-agent-development",
+    },
+    {
+        id: 17,
+        icon: "/assets/images/Icon-7.png",
+        title: "Business Workflow Automation",
+        content: "Connect your forms, CRM, emails, and internal tools into automated workflows that save hours every week and reduce manual errors.",
+        speed: "slow",
+        link: "/workflow-automation",
+    },
 ];

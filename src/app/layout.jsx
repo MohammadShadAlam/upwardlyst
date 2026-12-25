@@ -14,6 +14,9 @@ export const metadata = {
     title: "Dark Metrix - Digital Marketing Agency",
     icons: {
         icon: "/assets/images/dark metrix222.png",
+
+        apple: "/assets/images/dark metrix222.png",
+
     },
 };
 
