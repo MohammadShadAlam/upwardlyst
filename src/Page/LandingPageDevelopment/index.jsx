@@ -2,7 +2,7 @@
 
 import BannerInnerSection from "../../Components/Banner/Inner";
 import LandingPageDevelopmentSection from "../../Components/Services/LandingPageDevelopmentSection";
-import TestimonialSection from "../../Components/Testimonial/Testimonial";
+import TestimonialSection from "../../Components/Testimonial/testimonial";
 import NewsletterSection from "../../Components/Form/Newsletter";
 
 const LandingPageDevelopmentPage = () => {

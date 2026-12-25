@@ -2,7 +2,7 @@
 
 import BannerInnerSection from "../../Components/Banner/Inner";
 import LeadGenerationSection from "../../Components/Services/LeadGenerationSection";
-import TestimonialSection from "../../Components/Testimonial/Testimonial";
+import TestimonialSection from "../../Components/Testimonial/testimonial";
 import NewsletterSection from "../../Components/Form/Newsletter";
 
 const LeadGenerationPage = () => {

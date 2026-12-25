@@ -2,7 +2,7 @@
 
 import BannerInnerSection from "../../Components/Banner/Inner";
 import CroSection from "../../Components/Services/CroSection";
-import TestimonialSection from "../../Components/Testimonial/Testimonial";
+import TestimonialSection from "../../Components/Testimonial/testimonial";
 import NewsletterSection from "../../Components/Form/Newsletter";
 
 const CroPage = () => {

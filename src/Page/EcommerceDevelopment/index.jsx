@@ -2,7 +2,7 @@
 
 import BannerInnerSection from "../../Components/Banner/Inner";
 import EcommerceDevelopmentSection from "../../Components/Services/EcommerceDevelopmentSection";
-import TestimonialSection from "../../Components/Testimonial/Testimonial";
+import TestimonialSection from "../../Components/Testimonial/testimonial";
 import NewsletterSection from "../../Components/Form/Newsletter";
 
 const EcommerceDevelopmentPage = () => {
