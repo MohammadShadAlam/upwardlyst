@@ -13,7 +13,7 @@ import Providers from "./Providers";
 export const metadata = {
     title: "Dark Metrix - Digital Marketing Agency",
     icons: {
-        icon: "/assets/images/favicon.ico",
+        icon: "/assets/images/dark metrix222.png",
     },
 };
 
@@ -32,3 +32,4 @@ export default function RootLayout({ children }) {
         </html>
     );
 }
+

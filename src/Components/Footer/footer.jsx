@@ -76,7 +76,7 @@ const Footer = () => {
                                                 </a>
                                             </div>
                                             <div className="social-item-wrapper">
-                                                <a href="https://instagram.com" className="social-item">
+                                                <a href="https://www.instagram.com/darkmetrix_?fqnt=aGxpcG1rM3lpanlq" className="social-item">
                                                     <i className="fa-brands fa-instagram"></i>
                                                 </a>
                                             </div>

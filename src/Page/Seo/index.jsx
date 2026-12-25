@@ -11,7 +11,7 @@ import SeoSection from "../../Components/Services/SeoSection"; // Naya import
 function SeoPage(){
     return(
         <>
-            <HeadTitle title="Search Engine Optimization - Marko" />
+            <HeadTitle title="Search Engine Optimization - Dark Metrix" />
             <BannerInnerSection title="Search Engine Optimization" currentPage="Services Details" />
             <SeoSection />
             <TestimonialSection />

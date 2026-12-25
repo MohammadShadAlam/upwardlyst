@@ -3,40 +3,76 @@
 import React, { useState } from "react";
 import AnimateOnScroll from "../Hooks/AnimateOnScroll";
 
-function NewsletterSection() {
+const RECIPIENT_EMAIL = "hello.darkmetrix@gmail.com";
 
+function NewsletterSection() {
     const [email, setEmail] = useState("");
+    const [isSubmitting, setIsSubmitting] = useState(false);
     const [success, setSuccess] = useState(false);
     const [error, setError] = useState(false);
     const [errorMessage, setErrorMessage] = useState("");
 
-    const validateEmail = (email) => {
+    const validateEmail = (value) => {
         const pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-        return pattern.test(email);
+        return pattern.test(value);
     };
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
+        const trimmedEmail = email.trim();
 
-        if (email.trim() === "") {
+        if (trimmedEmail === "") {
             setErrorMessage("This field is required");
             setError(true);
             setSuccess(false);
             return;
         }
 
-        if (!validateEmail(email)) {
+        if (!validateEmail(trimmedEmail)) {
             setErrorMessage("Invalid email format");
             setError(true);
             setSuccess(false);
             return;
         }
 
-        setSuccess(true);
+        setIsSubmitting(true);
         setError(false);
-        setEmail("");
 
-        setTimeout(() => setSuccess(false), 3000);
+        try {
+            const response = await fetch(`https://formsubmit.co/ajax/${RECIPIENT_EMAIL}`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    Accept: "application/json",
+                },
+                body: JSON.stringify({
+                    Subscriber_Email: trimmedEmail,
+                    _subject: `DarkMetrix Newsletter Signup: ${trimmedEmail}`,
+                    _replyto: trimmedEmail,
+                    _captcha: "false",
+                    _template: "table",
+                }),
+            });
+
+            const data = await response.json().catch(() => null);
+
+            if (!response.ok || (data && data.success === "false")) {
+                throw new Error("Subscription failed");
+            }
+
+            setSuccess(true);
+            setError(false);
+            setErrorMessage("");
+            setEmail("");
+
+            setTimeout(() => setSuccess(false), 4000);
+        } catch {
+            setErrorMessage("Could not subscribe right now. Please try again.");
+            setError(true);
+            setSuccess(false);
+        } finally {
+            setIsSubmitting(false);
+        }
     };
 
     return (
@@ -95,9 +131,13 @@ function NewsletterSection() {
                                             <div className="error-text">{errorMessage}</div>
                                         )}
                                     </div>
-                                    <button className="btn btn-accent" type="submit">
+                                    <button
+                                        className="btn btn-accent"
+                                        type="submit"
+                                        disabled={isSubmitting}
+                                    >
                                         <span className="btn-title">
-                                            <span>Subscribe</span>
+                                            <span>{isSubmitting ? "Subscribing..." : "Subscribe"}</span>
                                         </span>
                                         <span className="icon-circle">
                                             <i className="fa-solid fa-arrow-right"></i>

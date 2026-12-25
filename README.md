@@ -1,6 +1,6 @@
-# Marko - Next.js (migrated from Vite + React Router)
+# Dark Metrix - Next.js (migrated from Vite + React Router)
 
-This is a 1:1 behavioral port of the original `marko-react` (Vite + React 19 +
+This is a 1:1 behavioral port of the original `Dark Metrix-react` (Vite + React 19 +
 React Router v7) project to Next.js (App Router). No UI, styling, layout,
 copy, or business logic was changed — only the routing/build layer.
 

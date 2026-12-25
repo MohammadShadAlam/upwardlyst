@@ -11,7 +11,7 @@ import PpcSection from "../../Components/Services/PpcSection";
 function PpcAdvertisingPage(){
     return(
         <>
-            <HeadTitle title="PPC Advertising - Marko" />
+            <HeadTitle title="PPC Advertising - Dark Metrix" />
             <BannerInnerSection title="PPC Advertising" currentPage="Services Details" />
             <PpcSection />
             <TestimonialSection />

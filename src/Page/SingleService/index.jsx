@@ -11,7 +11,7 @@ import SingleServiceSection from "../../Components/Services/singleservice";
 function SingleServicePage(){
     return(
         <>
-            <HeadTitle title="Single Service - Marko - Digital Marketing Agency" />
+            <HeadTitle title="Single Service - Dark Metrix - Digital Marketing Agency" />
             <BannerInnerSection title="Social Media Marketing" currentPage="Services Details" />
             <SingleServiceSection />
             <TestimonialSection />

@@ -1,7 +1,7 @@
 import ServicePage from "../../Page/Service";
 
 export const metadata = {
-    title: "Services - Marko - Digital Marketing Agency",
+    title: "Services - Dark Metrix - Digital Marketing Agency",
 };
 
 export default function Page() {

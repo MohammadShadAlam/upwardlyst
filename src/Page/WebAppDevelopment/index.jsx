@@ -11,7 +11,7 @@ import WebAppDevSection from "../../Components/Services/WebAppDevSection";
 function WebAppDevelopmentPage(){
     return(
         <>
-            <HeadTitle title="Web & App Development - Marko" />
+            <HeadTitle title="Web & App Development - Dark Metrix" />
             <BannerInnerSection title="Web & App Development" currentPage="Services Details" />
             <WebAppDevSection />
             <TestimonialSection />

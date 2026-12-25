@@ -11,7 +11,7 @@ import ContentMarketingSection from "../../Components/Services/ContentMarketingS
 function ContentMarketingPage(){
     return(
         <>
-            <HeadTitle title="Content Marketing - Marko" />
+            <HeadTitle title="Content Marketing - Dark Metrix" />
             <BannerInnerSection title="Content Marketing" currentPage="Services Details" />
             <ContentMarketingSection />
             <TestimonialSection />

@@ -1,7 +1,7 @@
 import CaseStudiesPage from "../../Page/CaseStudies";
 
 export const metadata = {
-    title: "Case Studies - Marko - Digital Marketing Agency",
+    title: "Case Studies - Dark Metrix - Digital Marketing Agency",
 };
 
 export default function Page() {

@@ -7,7 +7,6 @@ const MOBILE_SERVICE_CATEGORIES = [
   {
     id: "customers",
     title: "01. Get More Customers",
-    href: "/services/get-more-customers",
     items: [
       { label: "Performance Marketing", href: "/performance-marketing" },
       { label: "PPC Management", href: "/ppc-advertising" },
@@ -23,7 +22,6 @@ const MOBILE_SERVICE_CATEGORIES = [
   {
     id: "digital",
     title: "02. Build Digital Experiences",
-    href: "/services/build-digital-experiences",
     items: [
       { label: "Website Development", href: "/web-app-development" },
       { label: "E-commerce Development", href: "/ecommerce-development" },
@@ -35,7 +33,6 @@ const MOBILE_SERVICE_CATEGORIES = [
   {
     id: "automate",
     title: "03. Automate & Scale",
-    href: "/services/automate-and-scale",
     items: [
       { label: "AI Automation", href: "/artificial-intelligence" },
       { label: "AI Agent Development", href: "/ai-agent-development" },
@@ -47,7 +44,7 @@ const MOBILE_SERVICE_CATEGORIES = [
 function Sidebar() {
   const overlayRef = useRef(null);
   const sidebarRef = useRef(null);
-  const [openCat, setOpenCat] = useState("customers");
+  const [openCategory, setOpenCategory] = useState("customers");
 
   useEffect(() => {
     const menuBtn = document.querySelector(".nav-btn");
@@ -131,10 +128,10 @@ function Sidebar() {
             <img
               src="/assets/images/dark metrix logo white.png"
               className="site-logo img-fluid logo"
-              alt="Logo"
+              alt="DarkMetrix Logo"
             />
           </div>
-          <button type="button" className="close-btn" aria-label="Close menu">
+          <button type="button" className="close-btn" aria-label="Close navigation menu">
             <span>X</span>
           </button>
         </div>
@@ -155,7 +152,7 @@ function Sidebar() {
               <button
                 type="button"
                 className="sidebar-dropdown-btn"
-                aria-label="Toggle Services"
+                aria-label="Toggle Services menu"
               >
                 <i className="fa-solid fa-angle-down"></i>
               </button>
@@ -164,17 +161,17 @@ function Sidebar() {
             <ul className="sidebar-dropdown-menu">
               <li className="dm-sidebar-accordion-wrap">
                 <div className="dm-sidebar-services">
-                  {MOBILE_SERVICE_CATEGORIES.map((cat) => {
-                    const isOpen = openCat === cat.id;
+                  {MOBILE_SERVICE_CATEGORIES.map((category) => {
+                    const isOpen = openCategory === category.id;
                     return (
-                      <div key={cat.id} className="dm-sidebar-cat">
+                      <div key={category.id} className="dm-sidebar-cat">
                         <button
                           type="button"
                           className="dm-sidebar-cat-btn"
                           aria-expanded={isOpen}
-                          onClick={() => setOpenCat(isOpen ? "" : cat.id)}
+                          onClick={() => setOpenCategory(isOpen ? "" : category.id)}
                         >
-                          <span>{cat.title}</span>
+                          <span>{category.title}</span>
                           <i
                             className={`fa-solid ${
                               isOpen ? "fa-chevron-up" : "fa-chevron-down"
@@ -184,12 +181,7 @@ function Sidebar() {
 
                         {isOpen && (
                           <ul className="dm-sidebar-sublist">
-                            <li>
-                              <Link href={cat.href} className="dm-sidebar-overview">
-                                View All &rarr;
-                              </Link>
-                            </li>
-                            {cat.items.map((item) => (
+                            {category.items.map((item) => (
                               <li key={item.href}>
                                 <Link href={item.href} className="dm-sidebar-link">
                                   {item.label}

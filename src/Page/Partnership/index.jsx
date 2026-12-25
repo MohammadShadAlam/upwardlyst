@@ -11,7 +11,7 @@ import TestimonialSection from "../../Components/Testimonial/testimonial";
 function PartnershipPage(){
     return(
         <>
-            <HeadTitle title="Partnership - Marko - Digital Marketing Agency" />
+            <HeadTitle title="Partnership - Dark Metrix - Digital Marketing Agency" />
             <BannerInnerSection title="Partnership" currentPage="Partnership"/>
             <PartnershipListSection />
             <GuideBannerSection />

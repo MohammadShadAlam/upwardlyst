@@ -1,7 +1,7 @@
 import SinglePostPage from "../../Page/SinglePost";
 
 export const metadata = {
-    title: "Single Post - Marko - Digital Marketing Agency",
+    title: "Single Post - Dark Metrix - Digital Marketing Agency",
 };
 
 export default function Page() {

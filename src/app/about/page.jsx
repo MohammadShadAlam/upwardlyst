@@ -1,7 +1,7 @@
 import AboutPage from "../../Page/About";
 
 export const metadata = {
-    title: "About - Marko - Digital Marketing Agency",
+    title: "About - Dark Metrix - Digital Marketing Agency",
 };
 
 export default function Page() {

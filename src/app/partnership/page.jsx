@@ -1,7 +1,7 @@
 import PartnershipPage from "../../Page/Partnership";
 
 export const metadata = {
-    title: "Partnership - Marko - Digital Marketing Agency",
+    title: "Partnership - Dark Metrix - Digital Marketing Agency",
 };
 
 export default function Page() {

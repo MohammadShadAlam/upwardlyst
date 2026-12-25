@@ -124,7 +124,7 @@ function BannerHomeSection() {
                                            Dark Metrix is a digital marketing agency helping businesses get found, attract qualified customers and grow globally through SEO, performance marketing, paid ads, social media and conversion-focused web experiences.
                                         </p>
                                         <div className="d-flex flex-md-row flex-column justify-content-center justify-content-lg-start align-self-center align-self-lg-start gspace-3">
-                                            <a href="./about" className="btn btn-accent">
+                                            <a href="./contact" className="btn btn-accent">
                                                 <div className="btn-title">
                                                     <span>Get Free Consultation</span>
                                                 </div>

@@ -1,7 +1,7 @@
 import TestimonialPage from "../../Page/Testimonial";
 
 export const metadata = {
-    title: "Testimonials - Marko - Digital Marketing Agency",
+    title: "Testimonials - Dark Metrix - Digital Marketing Agency",
 };
 
 export default function Page() {
