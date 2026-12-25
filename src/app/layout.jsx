@@ -13,9 +13,9 @@ import Providers from "./Providers";
 export const metadata = {
     title: "Dark Metrix - Digital Marketing Agency",
     icons: {
-        icon: "/assets/images/dark metrix222.ico",
+        icon: "/assets/images/darkmetrix222.ico",
 
-        apple: "/assets/images/dark metrix222.ico",
+        apple: "/assets/images/darkmetrix222.ico",
 
     },
 };
