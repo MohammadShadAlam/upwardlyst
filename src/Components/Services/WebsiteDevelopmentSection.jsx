@@ -2,16 +2,16 @@ import React from "react";
 import { services } from "../../Data/ServiceData";
 import AnimateOnScroll from "../Hooks/AnimateOnScroll";
 
-const ArtificialIntelligenceSection = () => {
+const WebsiteDevelopmentSection = () => {
     return (
         <div className="section pb-0">
             <div className="hero-container">
                 <div className="d-flex flex-column gspace-5">
                     <div className="image-container">
                         <img
-                        src="/assets/images/dummy-img-600x400.jpg"
-                        alt="Service Image"
-                        className="single-service-img"
+                            src="/assets/images/dummy-img-600x400.jpg"
+                            alt="Website Development Service"
+                            className="single-service-img"
                         />
                         <div className="single-service-title-layout">
                             <div>
@@ -26,11 +26,11 @@ const ArtificialIntelligenceSection = () => {
                                         </AnimateOnScroll>
                                         <AnimateOnScroll animation="fadeInRight" speed="normal">
                                             <h3 className="title-heading">
-                                                Transform Your Business with Advanced AI Solutions
+                                                Build Fast, Modern &amp; High-Converting Websites
                                             </h3>
                                         </AnimateOnScroll>
                                         <p>
-                                            Automate processes, gain actionable data insights, and drive innovation with cutting-edge Artificial Intelligence tailored for your business growth.
+                                            Empower your business with custom, responsive websites designed to deliver seamless user experiences, strong SEO performance, and sustainable growth.
                                         </p>
                                     </div>
                                 </div>
@@ -44,75 +44,76 @@ const ArtificialIntelligenceSection = () => {
                             <div className="d-flex flex-column gspace-2">
                                 <h4>Overview</h4>
                                 <p>
-                                    At Dark Metrix, we harness the power of Artificial Intelligence to solve complex business challenges. We build intelligent systems designed to optimize your workflows and enhance customer experiences. From machine learning models and predictive analytics to natural language processing and smart automation, we provide end-to-end AI solutions.
-<br/>Whether you want to streamline daily operations or build custom AI applications, we turn cutting-edge technology into meaningful business opportunities.
+                                    Dark Metrix provides website development services designed to turn your online presence into a measurable growth engine. We combine clean UI/UX design, modern development frameworks, speed optimization, and SEO best practices to build websites that look sharp and perform seamlessly across every device.
+                                    <br />From dynamic business websites to custom web platforms, every project is built around fast load times, clear user journeys, and higher conversions.
                                 </p>
                                 <div className="row row-cols-md-2 row-cols-1 grid-spacer-2 grid-spacer-md-3">
                                     <div className="col">
                                         <div className="image-container">
-                                        <img
-                                            src="/assets/images/dummy-img-600x400.jpg"
-                                            alt="Service Image"
-                                            className="img-fluid"
-                                        />
+                                            <img
+                                                src="/assets/images/dummy-img-600x400.jpg"
+                                                alt="Website Development"
+                                                className="img-fluid"
+                                            />
                                         </div>
                                     </div>
                                     <div className="col">
                                         <div className="image-container">
-                                        <img
-                                            src="/assets/images/dummy-img-600x400.jpg"
-                                            alt="Service Image"
-                                            className="img-fluid"
-                                        />
+                                            <img
+                                                src="/assets/images/dummy-img-600x400.jpg"
+                                                alt="Responsive Web Design"
+                                                className="img-fluid"
+                                            />
                                         </div>
                                     </div>
                                 </div>
 
                                 <div className="card service-included">
-                                    <h4>What's Included</h4>
+                                    <h4>What&apos;s Included</h4>
                                     <div className="underline-accent-short"></div>
                                     <p>
-                                        Our AI services combine machine learning, automation, and predictive analytics to help your business operate smarter, scale faster, and deliver personalized experiences.
+                                        Our website development services connect design, development, SEO, and performance optimization to help you launch fast, scalable, and conversion-ready websites.
                                     </p>
                                     <div className="row row-cols-md-2 row-cols-1 grid-spacer-2">
                                         <div className="col">
                                             <ul className="check-list">
-                                                <li>AI Strategy & Consulting</li>
-                                                <li>Machine Learning Models</li>
-                                                <li>Predictive Data Analytics</li>
-                                                <li>Business Process Automation</li>
+                                                <li>Custom Website Development</li>
+                                                <li>Responsive Mobile-First Design</li>
+                                                <li>SEO-Friendly Structure &amp; Speed Optimization</li>
+                                                <li>UI/UX Design &amp; Prototyping</li>
                                             </ul>
                                         </div>
                                         <div className="col">
                                             <ul className="check-list">
-                                                <li>Natural Language Processing (NLP)</li>
-                                                <li>Custom AI App Development</li>
-                                                <li>Chatbots & Virtual Assistants</li>
+                                                <li>CMS &amp; Dynamic Website Setup</li>
+                                                <li>Website Maintenance &amp; Support</li>
+                                                <li>API &amp; Third-Party Integrations</li>
+                                                <li>Security &amp; Performance Monitoring</li>
                                             </ul>
                                         </div>
                                     </div>
                                 </div>
 
-                                <h4>Why Choose Dark Metrix for Artificial Intelligence?</h4>
+                                <h4>Why Choose Dark Metrix for Website Development?</h4>
                                 <p>
-                                    We go beyond basic automation. Every AI strategy is built around your operational needs, business goals, and data security to create measurable impact.
+                                    We don&apos;t just build websites that look good. Every layout, feature, and line of code is crafted around user experience, speed, and the business results your website needs to deliver.
                                 </p>
 
-                                <div className="row row-cols-2 mt-4">
+                                <div className="row row-cols-2">
                                     <div className="col">
                                         <div className="d-flex flex-column gspace-2">
                                             <div className="d-flex flex-column flex-md-row align-items-center text-center text-md-start gspace-1">
-                                                <i className="fa-regular fa-2x fa-circle-check" style={{ color: '#a855f7' }}></i>
+                                                <i className="fa-regular fa-2x fa-circle-check accent-color"></i>
                                                 <div className="d-flex flex-column gspace-0">
-                                                    <h5>Intent-Driven Strategy</h5>
-                                                    <p>Built around your operational needs and business goals.</p>
+                                                    <h5>Responsive Design</h5>
+                                                    <p>Seamless experience on mobile, tablet and desktop.</p>
                                                 </div>
                                             </div>
-                                            <div className="d-flex flex-column flex-md-row align-items-center text-center text-md-start gspace-1 mt-3">
-                                                <i className="fa-regular fa-2x fa-circle-check" style={{ color: '#a855f7' }}></i>
+                                            <div className="d-flex flex-column flex-md-row align-items-center text-center text-md-start gspace-1">
+                                                <i className="fa-regular fa-2x fa-circle-check accent-color"></i>
                                                 <div className="d-flex flex-column gspace-0">
-                                                    <h5>Custom AI Models</h5>
-                                                    <p>Technology designed to solve your specific industry challenges.</p>
+                                                    <h5>Conversion-Focused UX</h5>
+                                                    <p>Guide visitors smoothly toward inquiries and sales.</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -120,17 +121,17 @@ const ArtificialIntelligenceSection = () => {
                                     <div className="col">
                                         <div className="d-flex flex-column gspace-2">
                                             <div className="d-flex flex-column flex-md-row align-items-center text-center text-md-start gspace-1">
-                                                <i className="fa-regular fa-2x fa-circle-check" style={{ color: '#a855f7' }}></i>
+                                                <i className="fa-regular fa-2x fa-circle-check accent-color"></i>
                                                 <div className="d-flex flex-column gspace-0">
-                                                    <h5>Performance Focused</h5>
-                                                    <p>Solutions optimized for maximum efficiency and ROI.</p>
+                                                    <h5>Fast &amp; SEO-Ready</h5>
+                                                    <p>Clean code built for speed and search visibility.</p>
                                                 </div>
                                             </div>
-                                            <div className="d-flex flex-column flex-md-row align-items-center text-center text-md-start gspace-1 mt-3">
-                                                <i className="fa-regular fa-2x fa-circle-check" style={{ color: '#a855f7' }}></i>
+                                            <div className="d-flex flex-column flex-md-row align-items-center text-center text-md-start gspace-1">
+                                                <i className="fa-regular fa-2x fa-circle-check accent-color"></i>
                                                 <div className="d-flex flex-column gspace-0">
-                                                    <h5>Data-Led Decisions</h5>
-                                                    <p>Clear insights and predictive analytics guide every step.</p>
+                                                    <h5>Scalable Architecture</h5>
+                                                    <p>Easy to manage, update and grow over time.</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -141,26 +142,26 @@ const ArtificialIntelligenceSection = () => {
                         <div className="col col-lg-4">
                             <div className="d-flex flex-column flex-md-row flex-lg-column justify-content-between gspace-5">
                                 <div className="card service-recent">
-                                <h4>Recent Services</h4>
-                                <div className="underline-accent-short"></div>
-                                <ul className="single-service-list">
-                                    {services.map((service) => (
-                                        <li key={service.id}>
-                                        <a href={service.link} className="hover:underline">
-                                            {service.title}
-                                        </a>
-                                        </li>
-                                    ))}
-                                </ul>
+                                    <h4>Recent Services</h4>
+                                    <div className="underline-accent-short"></div>
+                                    <ul className="single-service-list">
+                                        {services.map((service) => (
+                                            <li key={service.id}>
+                                                <a href={service.link} className="hover:underline">
+                                                    {service.title}
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
                                 </div>
                                 <div className="cta-service-banner">
                                     <div className="spacer"></div>
-                                    <h3 className="title-heading">Ready to Innovate with AI?</h3>
+                                    <h3 className="title-heading">Transform Your Business with Dark Metrix!</h3>
                                     <p>
-                                        Take your digital transformation to the next level with data-driven AI strategies and innovative solutions. Let's create something amazing together!
+                                        Take your digital marketing to the next level with data-driven strategies and innovative solutions. Let&apos;s create something amazing together!
                                     </p>
                                     <div className="link-wrapper">
-                                        <a href="/contact">Contact Us</a>
+                                        <a href="about">Read More</a>
                                         <i className="fa-solid fa-circle-arrow-right"></i>
                                     </div>
                                 </div>
@@ -173,4 +174,4 @@ const ArtificialIntelligenceSection = () => {
     );
 };
 
-export default ArtificialIntelligenceSection;
+export default WebsiteDevelopmentSection;

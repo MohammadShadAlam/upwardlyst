@@ -42,18 +42,18 @@ export const services = [
     {
         id: 6,
         icon: "/assets/images/Icon-4.png",
-        title: "Web & App Development",
+        title: "Website Development",
         content: "Build fast, SEO-friendly websites and digital products designed to improve user experience, conversions and long-term business growth.",
         speed: "slow",
-        link: "/web-app-development",
+        link: "/website-development",
     },
     {
         id: 7,
         icon: "/assets/images/digital-marketing-icons-N952ZWA.png",
-        title: "Artificial Intelligence",
+        title: "AI Automation",
         content: "Automate processes, gain actionable data insights, and drive innovation with custom AI models and intelligent software solutions.",
         speed: "slow",
-        link: "/artificial-intelligence",
+        link: "/ai-automation",
     },
     {
         id: 8,

@@ -7,9 +7,9 @@ const MapsSection = () => {
             <iframe
             loading="lazy"
             className="maps overflow-hidden"
-            src="https://maps.google.com/maps?q=London%20Eye%2C%20London%2C%20United%20Kingdom&t=m&z=14&output=embed&iwloc=near"
-            title="London Eye, London, United Kingdom"
-            aria-label="London Eye, London, United Kingdom" 
+            src="https://maps.google.com/maps?q=Jagat%20Trade%20Centre%2C%20Frazer%20Road%2C%20Patna%2C%20Bihar&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Dark Metrix Location - JTC, Frazer Road, Patna"
+            aria-label="Dark Metrix Location - JTC, Frazer Road, Patna" 
             ></iframe>
         </div>
     </div>

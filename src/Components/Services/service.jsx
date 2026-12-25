@@ -44,6 +44,7 @@ const SERVICE_TABS = [
     label: "Automate & Scale",
     match: (item) => {
       const text = `${item.title ?? ""} ${item.link ?? ""}`.toLowerCase();
+      if (text.includes("email")) return false;
       return (
         text.includes("ai") ||
         text.includes("artificial") ||

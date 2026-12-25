@@ -30,7 +30,7 @@ const SERVICE_CATEGORIES = [
     count: "5 services",
     href: "/services/build-digital-experiences",
     items: [
-      { label: "Website Development", href: "/web-app-development" },
+      { label: "Website Development", href: "/website-development" },
       { label: "E-commerce Development", href: "/ecommerce-development" },
       { label: "Web Application Development", href: "/web-application-development" },
       { label: "Mobile App Development", href: "/mobile-app-development" },
@@ -43,7 +43,7 @@ const SERVICE_CATEGORIES = [
     count: "3 services",
     href: "/services/automate-and-scale",
     items: [
-      { label: "AI Automation", href: "/artificial-intelligence" },
+      { label: "AI Automation", href: "/ai-automation" },
       { label: "AI Agent Development", href: "/ai-agent-development" },
       { label: "Business Workflow Automation", href: "/workflow-automation" },
     ],

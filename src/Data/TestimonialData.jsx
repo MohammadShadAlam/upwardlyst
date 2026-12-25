@@ -10,7 +10,7 @@ export const testimonials = [
     {
         id: 2,
         name: "Robin Hembrom",
-        title: "Marketing Head",
+        title: "Senior Designer, Harman Middle East",
         content: "We've worked with many agencies before, but Dark Metrix stands out. Their data-driven approach and creative solutions gave us an edge over competitors.",
         rating: 5,
         image: "/assets/images/image 44.jpeg",
@@ -33,8 +33,8 @@ export const testimonials = [
     },
     {
         id: 5,
-        name: "Robin Hembrom ",
-        title: "Senior Designer, Harman Middle East",
+        name: "Rabiul Islam",
+        title: "Founder and CEO, Techforing",
         content: "Dark Metrix completely transformed our online presence! Their digital marketing strategies helped us double our revenue in just six months.",
         rating: 5,
         image: "/assets/images/image 99.png",

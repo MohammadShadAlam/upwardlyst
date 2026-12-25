@@ -6,14 +6,14 @@ import BannerInnerSection from "../../Components/Banner/Inner";
 import NewsletterSection from "../../Components/Form/Newsletter";
 import TestimonialSection from "../../Components/Testimonial/testimonial";
 import FaqSection from "../../Components/FAQs/faq";
-import WebAppDevSection from "../../Components/Services/WebAppDevSection";
+import WebsiteDevelopmentSection from "../../Components/Services/WebsiteDevelopmentSection";
 
-function WebAppDevelopmentPage(){
+function WebsiteDevelopmentPage(){
     return(
         <>
-            <HeadTitle title="Web & App Development - Dark Metrix" />
-            <BannerInnerSection title="Web & App Development" currentPage="Services Details" />
-            <WebAppDevSection />
+           <HeadTitle title="Website Development - Dark Metrix - Digital Marketing Agency"/>
+            <BannerInnerSection title="Website Development" currentPage="Services Details" />
+           <WebsiteDevelopmentSection/>
             <TestimonialSection />
             <NewsletterSection />
             <FaqSection />
@@ -21,4 +21,4 @@ function WebAppDevelopmentPage(){
     );
 }
 
-export default WebAppDevelopmentPage;
+export default WebsiteDevelopmentPage;

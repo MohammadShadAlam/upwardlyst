@@ -66,14 +66,14 @@ function AboutSection(){
                                         <li><a href="./performance-marketing">Performance Marketing</a></li>
                                         <li><a href="./seo">Search Engine Optimization</a></li>
                                         <li><a href="./ppc-advertising">PPC Advertising</a></li>
-                                        <li><a href="/artificial-intelligence">Artificial Intelligence</a></li>
+                                        <li><a href="/ai-automation">AI Automation</a></li>
                                       </ul>
                                     </div>
                                     <div className="about-list">
                                       <ul className="check-list">
                                         <li><a href="./single_services">Social Media Marketing</a></li>
                                         <li><a href="./content-marketing">Content Marketing</a></li>
-                                        <li><a href="./web-app-development">Web & App Development</a></li>
+                                        <li><a href="/website-development">Website Development</a></li>
 
                                     </ul>
                                 </div>

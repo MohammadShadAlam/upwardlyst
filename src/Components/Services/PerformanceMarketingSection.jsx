@@ -9,9 +9,9 @@ const PerformanceMarketingSection = () => {
                 <div className="d-flex flex-column gspace-5">
                     <div className="image-container">
                         <img
-                        src="/assets/images/dummy-img-600x400.jpg"
-                        alt="Performance Marketing Service"
-                        className="single-service-img"
+                            src="/assets/images/dummy-img-600x400.jpg"
+                            alt="Performance Marketing Service"
+                            className="single-service-img"
                         />
                         <div className="single-service-title-layout">
                             <div>
@@ -30,7 +30,7 @@ const PerformanceMarketingSection = () => {
                                             </h3>
                                         </AnimateOnScroll>
                                         <p>
-                                           Reach the right customers, generate qualified leads and scale what works with performance marketing built around data, conversions and real business outcomes.
+                                            Reach the right customers, generate qualified leads and scale what works with performance marketing built around data, conversions and real business outcomes.
                                         </p>
                                     </div>
                                 </div>
@@ -44,52 +44,51 @@ const PerformanceMarketingSection = () => {
                             <div className="d-flex flex-column gspace-2">
                                 <h4>Overview</h4>
                                 <p>
-                                   Darkmetrix provides performance marketing services designed to turn advertising spend into measurable business growth. We combine paid media, audience targeting, creative testing, conversion optimization and analytics to help businesses acquire customers more efficiently.
-<br/>From generating qualified leads to increasing online sales, every campaign is continuously measured and optimized around the results that matter to your business.
+                                    Darkmetrix provides performance marketing services designed to turn advertising spend into measurable business growth. We combine paid media, audience targeting, creative testing, conversion optimization and analytics to help businesses acquire customers more efficiently.
+                                    <br />From generating qualified leads to increasing online sales, every campaign is continuously measured and optimized around the results that matter to your business.
                                 </p>
                                 <div className="row row-cols-md-2 row-cols-1 grid-spacer-2 grid-spacer-md-3">
                                     <div className="col">
                                         <div className="image-container">
-                                        <img
-                                            src="/assets/images/dummy-img-600x400.jpg"
-                                            alt="Service Image"
-                                            className="img-fluid"
-                                        />
+                                            <img
+                                                src="/assets/images/dummy-img-600x400.jpg"
+                                                alt="Service Image"
+                                                className="img-fluid"
+                                            />
                                         </div>
                                     </div>
                                     <div className="col">
                                         <div className="image-container">
-                                        <img
-                                            src="/assets/images/dummy-img-600x400.jpg"
-                                            alt="Service Image"
-                                            className="img-fluid"
-                                        />
+                                            <img
+                                                src="/assets/images/dummy-img-600x400.jpg"
+                                                alt="Service Image"
+                                                className="img-fluid"
+                                            />
                                         </div>
                                     </div>
                                 </div>
 
                                 <div className="card service-included">
-                                    <h4>What's Included</h4>
+                                    <h4>What&apos;s Included</h4>
                                     <div className="underline-accent-short"></div>
                                     <p>
-                                       Our performance marketing services connect strategy, advertising, creative and analytics to help you acquire customers, improve conversions and scale profitable campaigns.
+                                        Our performance marketing services connect strategy, advertising, creative and analytics to help you acquire customers, improve conversions and scale profitable campaigns.
                                     </p>
                                     <div className="row row-cols-md-2 row-cols-1 grid-spacer-2">
                                         <div className="col">
                                             <ul className="check-list">
-                                               <li><a href="./performance-marketing">Performance Marketing</a></li>
-                                        <li><a href="./seo">Search Engine Optimization</a></li>
-                                        <li><a href="./ppc-advertising">PPC Advertising</a></li>
-                                       <li><a href="./single_services">Social Media Marketing</a></li>
-                                    <li><a href="./content-marketing">Content Marketing</a></li>
-                                        <li><a href="./web-app-development">Web & App Development</a></li>
-                                      </ul>
-                                    </div>
-                                    <div className="about-list">
-                                      <ul className="check-list">
-                                        
-                                        <li><a href="./content-marketing">Content Marketing</a></li>
-                                        <li><a href="./web-app-development">Web & App Development</a></li>
+                                                <li>Paid Ads Strategy &amp; Funnel Setup</li>
+                                                <li>Google &amp; Meta Ads Management</li>
+                                                <li>Audience Research &amp; Retargeting</li>
+                                                <li>Ad Creative Testing &amp; Optimization</li>
+                                            </ul>
+                                        </div>
+                                        <div className="col">
+                                            <ul className="check-list">
+                                                <li>Conversion Tracking &amp; Pixel Setup</li>
+                                                <li>Landing Page &amp; CRO Recommendations</li>
+                                                <li>ROAS, CPA &amp; Budget Optimization</li>
+                                                <li>Weekly Performance Reporting</li>
                                             </ul>
                                         </div>
                                     </div>
@@ -97,7 +96,7 @@ const PerformanceMarketingSection = () => {
 
                                 <h4>Why Choose Dark Metrix for Performance Marketing?</h4>
                                 <p>
-                                    We don't optimize campaigns for clicks alone. Every decision is guided by customer intent, conversion data and the business outcomes your marketing needs to deliver.
+                                    We don&apos;t optimize campaigns for clicks alone. Every decision is guided by customer intent, conversion data and the business outcomes your marketing needs to deliver.
                                 </p>
 
                                 <div className="row row-cols-2">
@@ -143,23 +142,23 @@ const PerformanceMarketingSection = () => {
                         <div className="col col-lg-4">
                             <div className="d-flex flex-column flex-md-row flex-lg-column justify-content-between gspace-5">
                                 <div className="card service-recent">
-                                <h4>Recent Services</h4>
-                                <div className="underline-accent-short"></div>
-                                <ul className="single-service-list">
-                                    {services.map((service) => (
-                                        <li key={service.id}>
-                                        <a href={service.link} className="hover:underline">
-                                            {service.title}
-                                        </a>
-                                        </li>
-                                    ))}
-                                </ul>
+                                    <h4>Recent Services</h4>
+                                    <div className="underline-accent-short"></div>
+                                    <ul className="single-service-list">
+                                        {services.map((service) => (
+                                            <li key={service.id}>
+                                                <a href={service.link} className="hover:underline">
+                                                    {service.title}
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
                                 </div>
                                 <div className="cta-service-banner">
                                     <div className="spacer"></div>
                                     <h3 className="title-heading">Transform Your Business with Dark Metrix!</h3>
                                     <p>
-                                        Take your digital marketing to the next level with data-driven strategies and innovative solutions. Let's create something amazing together!
+                                        Take your digital marketing to the next level with data-driven strategies and innovative solutions. Let&apos;s create something amazing together!
                                     </p>
                                     <div className="link-wrapper">
                                         <a href="about">Read More</a>

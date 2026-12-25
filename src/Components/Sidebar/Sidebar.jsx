@@ -23,7 +23,7 @@ const MOBILE_SERVICE_CATEGORIES = [
     id: "digital",
     title: "02. Build Digital Experiences",
     items: [
-      { label: "Website Development", href: "/web-app-development" },
+      { label: "Website Development", href: "/website-development" },
       { label: "E-commerce Development", href: "/ecommerce-development" },
       { label: "Web Application Development", href: "/web-application-development" },
       { label: "Mobile App Development", href: "/mobile-app-development" },
@@ -34,7 +34,7 @@ const MOBILE_SERVICE_CATEGORIES = [
     id: "automate",
     title: "03. Automate & Scale",
     items: [
-      { label: "AI Automation", href: "/artificial-intelligence" },
+      { label: "AI Automation", href: "/ai-automation" },
       { label: "AI Agent Development", href: "/ai-agent-development" },
       { label: "Business Workflow Automation", href: "/workflow-automation" },
     ],

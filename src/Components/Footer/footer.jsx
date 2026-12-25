@@ -44,10 +44,10 @@ const Footer = () => {
                                         <li><a href="/performance-marketing">Performance Marketing</a></li>
                                         <li><a href="/single_services">WhatsApp Marketing</a></li>
                                         <li><a href="/single_services">LinkedIn Marketing</a></li>
-                                        <li><a href="/artificial-intelligence">Artificial Intelligence</a></li>
+                                        <li><a href="/ai-automation">AI Automation</a></li>
                                         <li><a href="/single_services">Email Marketing</a></li>
                                         <li><a href="/single_services">Social Media Marketing</a></li>
-                                        <li><a href="/web-app-development">Web & App Development</a></li>
+                                        <li><a href="/website-development">Website Development</a></li>
                                         <li><a href="/single_services">Branding & Design</a></li>
                                         
                                     </ul>

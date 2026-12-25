@@ -8,16 +8,16 @@ import TestimonialSection from "../../Components/Testimonial/testimonial";
 import FaqSection from "../../Components/FAQs/faq";
 
 // Naya component yahan import kiya hai
-import ArtificialIntelligenceSection from "../../Components/Services/ArtificialIntelligenceSection"; 
+import AlAutomationSection from "../../Components/Services/AiAutomationSection"; 
 
 function ArtificialIntelligencePage(){
     return(
         <>
-            <HeadTitle title="Artificial Intelligence - Dark Metrix - Digital Marketing Agency" />
+           <HeadTitle title="AI Automation - Dark Metrix - Digital Marketing Agency"/>
             <BannerInnerSection title="Artificial Intelligence" currentPage="Services Details" />
             
             {/* Ye raha aapka same-to-same service design */}
-            <ArtificialIntelligenceSection /> 
+            <AlAutomationSection /> 
             
             <TestimonialSection />
             <NewsletterSection />
@@ -26,4 +26,4 @@ function ArtificialIntelligencePage(){
     );
 }
 
-export default ArtificialIntelligencePage;
+export default AlAutomationSection;
