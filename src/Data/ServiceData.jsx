@@ -135,4 +135,12 @@ export const services = [
         speed: "slow",
         link: "/workflow-automation",
     },
+{
+    id: 18,
+    icon: "/assets/images/Icon-7.png",
+    title: "Design and Branding",
+    content: "Build cohesive brand identities, UI/UX design systems, logos, and visual assets that make your business stand out.",
+    speed: "normal",
+    link: "/design-and-branding",
+  },
 ];

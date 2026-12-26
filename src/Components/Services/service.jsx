@@ -35,7 +35,9 @@ const SERVICE_TABS = [
         text.includes("app") ||
         text.includes("ecommerce") ||
         text.includes("e-commerce") ||
-        text.includes("landing")
+        text.includes("landing") ||
+        text.includes("design") ||
+        text.includes("brand")
       );
     },
   },

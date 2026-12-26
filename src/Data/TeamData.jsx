@@ -17,14 +17,14 @@ export const teamData = [
 		image: "/assets/images/image 38.png",
 		socials: {
 		facebook: "https://facebook.com",
-		instagram: "https://instagram.com",
+		instagram: "https://www.instagram.com/___simab?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
 		linkedin: "https://linkedin.com",
 		},
 	},
 	{
 		id: 3,
-		name: "Daniel Cruz",
-		title: "Performance Marketing Lead",
+		name: "Mohammad Danish",
+		title: "CMO & Head of Growth",
 		image: "/assets/images/dummy-img-600x800.jpg",
 		socials: {
 		facebook: "https://facebook.com",

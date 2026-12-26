@@ -95,7 +95,7 @@ const Footer = () => {
                     </div>
 
                     <div className="copyright-container">
-                        <span className="copyright">© 2026 Dark Metrix. Fox Creation All Rights Reserved.</span>
+                        <span className="copyright">Dark Metrix | All Rights Reserved.</span>
                         <div className="d-flex flex-row gspace-2">
                             <a href="#" className="legal-link">Terms of Service</a>
                             <a href="#" className="legal-link">Privacy Policy</a>

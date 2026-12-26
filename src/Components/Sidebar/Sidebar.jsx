@@ -28,6 +28,7 @@ const MOBILE_SERVICE_CATEGORIES = [
       { label: "Web Application Development", href: "/web-application-development" },
       { label: "Mobile App Development", href: "/mobile-app-development" },
       { label: "Landing Page Development", href: "/landing-page-development" },
+      { label: "Design and Branding", href: "/design-and-branding" },
     ],
   },
   {
